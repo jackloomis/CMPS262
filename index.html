@@ -31,7 +31,9 @@
                 font-style: italic;
                 font-size: 16px;
             }
+        </style>
 
+        <style>
             table {
                 margin-right: auto;
                 margin-left: auto;
@@ -39,25 +41,29 @@
 
             ul {
                 list-style-type: none;
-                margin: auto;
+                display: flex;
+                justify-content: space-evenly;
+                margin: 0;
                 padding: 0;
-                width: 200px;
+                width: 100%;
                 background-color: #f1f1f1;
             }
 
-            li {
+            li a{
                 display: block;
-                margin: auto;
                 padding: 8px 16px;
-                width: 100px;
                 text-decoration: none;
             }
 
-            li a:hover {
+            li a.active {
+               background-color: #4CAF50;
+               color: white;
+            }
+
+            li a:hover:not(.active) {
                 background-color: #555;
                 color: white;
             }
-
         </style>
     </head>
 
@@ -67,38 +73,43 @@
             <ul>
                 <li><a href="#home">Home</a></li>
                 <li><a href="#photo">Photo</a></li>
+                <li><a href="#aboutMe">About Me</a></li>
+                <li><a href="#interests">Interests</a></li>
                 <li><a href="#classes">Classes</a></li>
-                <li><a href="#hobbies">Hobbies</a></li>
+                <li><a href="#contactInfo">Contact</a></li>
             </ul>
         </div>
 
-        <div>
+        <div id="home">
         <h1>CMPS 262</h1>
         <h3>Jack Loomis</h3>
+        </div>
+
+        <div id="photo">
             <img src="images/20260403_181441.jpg" width="200">
         </div>
 
-        <div style="background-color: lightblue">
+        <div id="aboutMe" style="background-color: lightblue">
         <h4>About Me</h4>
             <p>I am 28 years old and I am from York, PA</p>
             <p>I got my associate's degree in philosophy at Harrisburg Area Community College</p>
             <p>I am currently living in Pittsburgh, PA and getting my bachelor's degree in applied computer science at Point Park University</p>
         </div>
 
-        <div style="background-color: lightblue">
+        <div id="interests" style="background-color: lightblue">
         <h4>Interests</h4>
                 <p>Video games, particularly FPS games and open-world RPGs</p>
                 <p>Going for walks and spending time outdoors</p>
                 <p>Listening to music and going to concerts</p>
         </div>
 
-        <div style="background-color: lightblue">
+        <div id="classes" style="background-color: lightblue">
         <h4>Summer 2026 Term II Courses</h4>
                 <p>CMPS 262 - Advanced Programming</p>
                 <p>ENG 251 - World Literature: Novels</p>
         </div>
 
-        <div style="background-color: lightblue">
+        <div id="contactInfo" style="background-color: lightblue">
         <h4>Contact Information</h4>
                 <p>School Email - <a href="mailto:jack.loomis@pointpark.edu">jack.loomis@pointpark.edu</a></p>
                 <p>Personal Email - <a href="mailto:jackloomis4@gmail.com">jackloomis4@gmail.com</a></p>
