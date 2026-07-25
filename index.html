@@ -113,6 +113,7 @@
                 <li><a href="#classes" class="nav-link">Classes</a></li>
                 <li><a href="#contactInfo" class="nav-link">Contact</a></li>
                 <li><a href="#animation" class="nav-link">Animated GIF</a></li>
+                <li><a href="#seeWhatYouTyped" class="nav-link">Test Form</a></li>
                 <li><a href="#sampleTable" class="nav-link">Sample Table</a></li>
                 <li><a href="#changeStyle" class="nav-link">Change Page Style</a></li>
             </ul>
@@ -158,6 +159,14 @@
         <h4>This bird will fly!</h4>
         <form id="form1" runat="server">
             <img id="sldr" src="images/flying.gif" style="position:absolute">
+        </form>
+        </div>
+
+        <div id="seeWhatYouTyped" class="page">
+        <form id="form2">
+            <h4>Enter your favorite sports team:</h4>
+            <input type="text" id="sportsTeam"><br><br>
+            <input type="submit">
         </form>
         </div>
 
@@ -238,6 +247,12 @@
                     $("#sldr").css("left", "0px");
                     rgt();
                 }
+
+                $("#form2").on("submit", function(event) {
+                    event.preventDefault();
+                    let sportsTeam = $("#sportsTeam").val();
+                    document.write("Your favorite sports team is " + sportsTeam);
+                })
 
                 $("input[name='font']").change(function() {
                     let selectedFont = $(this).val();
