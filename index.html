@@ -3,6 +3,8 @@
     <head>
         <title>My Personal Page</title>
 
+        <script src="jquery-3.3.1.min.js"></script>
+
         <style>
             body {
                 color: purple;
@@ -64,6 +66,24 @@
                 background-color: #555;
                 color: white;
             }
+
+            #styling {
+                background-color: lightblue;
+                padding: 20px;
+            }
+
+            select {
+                padding: 5px;
+                margin: 5px;
+            }
+
+            label {
+                margin: 10px;
+            }
+
+            #home {
+                display: block;
+            }
         </style>
     </head>
 
@@ -71,52 +91,52 @@
 
         <div>
             <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#photo">Photo</a></li>
-                <li><a href="#aboutMe">About Me</a></li>
-                <li><a href="#interests">Interests</a></li>
-                <li><a href="#classes">Classes</a></li>
-                <li><a href="#contactInfo">Contact</a></li>
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#photo" class="nav-link">Photo</a></li>
+                <li><a href="#aboutMe" class="nav-link">About Me</a></li>
+                <li><a href="#interests" class="nav-link">Interests</a></li>
+                <li><a href="#classes" class="nav-link">Classes</a></li>
+                <li><a href="#contactInfo" class="nav-link">Contact</a></li>
             </ul>
         </div>
 
-        <div id="home">
+        <div id="home" class="page">
         <h1>CMPS 262</h1>
         <h3>Jack Loomis</h3>
         </div>
 
-        <div id="photo">
+        <div id="photo" class="page">
             <img src="images/20260403_181441.jpg" width="200">
         </div>
 
-        <div id="aboutMe" style="background-color: lightblue">
+        <div id="aboutMe" class="page" style="background-color: lightblue">
         <h4>About Me</h4>
             <p>I am 28 years old and I am from York, PA</p>
             <p>I got my associate's degree in philosophy at Harrisburg Area Community College</p>
             <p>I am currently living in Pittsburgh, PA and getting my bachelor's degree in applied computer science at Point Park University</p>
         </div>
 
-        <div id="interests" style="background-color: lightblue">
+        <div id="interests" class="page" style="background-color: lightblue">
         <h4>Interests</h4>
                 <p>Video games, particularly FPS games and open-world RPGs</p>
                 <p>Going for walks and spending time outdoors</p>
                 <p>Listening to music and going to concerts</p>
         </div>
 
-        <div id="classes" style="background-color: lightblue">
+        <div id="classes" class="page" style="background-color: lightblue">
         <h4>Summer 2026 Term II Courses</h4>
                 <p>CMPS 262 - Advanced Programming</p>
                 <p>ENG 251 - World Literature: Novels</p>
         </div>
 
-        <div id="contactInfo" style="background-color: lightblue">
+        <div id="contactInfo" class="page" style="background-color: lightblue">
         <h4>Contact Information</h4>
                 <p>School Email - <a href="mailto:jack.loomis@pointpark.edu">jack.loomis@pointpark.edu</a></p>
                 <p>Personal Email - <a href="mailto:jackloomis4@gmail.com">jackloomis4@gmail.com</a></p>
                 <p>Phone Number - 717-424-2849</p>
         </div>
 
-        <div style="background-color: lightblue">
+        <div id="table" class="page" style="background-color: lightblue">
             <table>
                 <tr>
                     <td><p>July 2026</p></td>
