@@ -102,6 +102,7 @@
                 <li><a href="#interests" class="nav-link">Interests</a></li>
                 <li><a href="#classes" class="nav-link">Classes</a></li>
                 <li><a href="#contactInfo" class="nav-link">Contact</a></li>
+                <li><a href="#changeStyle" class="nav-link">Change Page Style</a></li>
             </ul>
         </div>
 
@@ -139,6 +140,51 @@
                 <p>School Email - <a href="mailto:jack.loomis@pointpark.edu">jack.loomis@pointpark.edu</a></p>
                 <p>Personal Email - <a href="mailto:jackloomis4@gmail.com">jackloomis4@gmail.com</a></p>
                 <p>Phone Number - 717-424-2849</p>
+        </div>
+
+        <div id="changeStyle" class="page">
+        <h1>Change Page Style</h1>
+
+        <p>Choose font:</p>
+        <input type="radio" name="font" value="Arial">
+            <label>Arial</label>
+        <input type="radio" name="font" value="Brush Script MT">
+            <label>Brush Script MT</label>
+        <input type="radio" name="font" value="Courier New">
+            <label>Courier New</label>
+        <input type="radio" name="font" value="Garamond">
+            <label>Garamond</label>
+        <input type="radio" name="font" value="Georgia">
+            <label>Georgia</label>
+        <input type="radio" name="font" value="Tahoma">
+            <label>Tahoma</label>
+        <!-- set Times New Roman as checked since it is the default font -->
+        <input type="radio" name="font" value="Times New Roman" checked>
+            <label>Times New Roman</label>
+        <input type="radio" name="font" value="Trebuchet MS">
+            <label>Trebuchet MS</label>
+        <input type="radio" name="font" value="Verdana">
+            <label>Verdana</label>
+
+        <p>Choose font color:</p>
+        <select id="chooseFontColor">
+            <option value="Aquamarine">Aquamarine</option>
+            <option value="Black">Black</option>
+            <option value="Crimson">Crimson</option>
+            <option value="Gold">Gold</option>
+            <option value="Indigo">Indigo</option>
+            <option value="Magenta">Magenta</option>
+            <option value="Navy">Navy</option>
+            <option value="Orange">Orange</option>
+            <!-- set Purple as selected since it is my page's default font color -->
+            <option value="Purple" selected>Purple</option>
+            <option value="Sienna">Sienna</option>
+            <option value="Teal">Teal</option>
+        </select>
+
+        <br><br>
+
+        <button id="resetStyle">Reset Page Style to Default</button>
         </div>
 
         <div id="table" class="page" style="background-color: lightblue">
