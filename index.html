@@ -67,7 +67,7 @@
                 color: white;
             }
 
-            #styling {
+            #changeStyle {
                 background-color: lightblue;
                 padding: 20px;
             }
@@ -202,6 +202,7 @@
 
         <script>
             $(document).ready(function() {
+
                 $(".nav-link").click(function(event) {
                     event.preventDefault();
                     $(".nav-link").removeClass("active");
@@ -209,6 +210,26 @@
                     $(".page").hide();
                     $($(this).attr("href")).fadeIn(300);
                 });
+
+                $("input[name='font']").change(function() {
+                    let selectedFont = $(this).val();
+                    $("body").css("font-family", selectedFont);
+                });
+
+                $("#chooseFontColor").change(function() {
+                    let selectedColor = $(this).val();
+                    $("body").css("color", selectedColor);
+                });
+
+                $("#resetStyle").click(function() {
+                    $("body").css({
+                        "font-family": "Times New Roman",
+                        "color": "purple"
+                    });
+                    // set radio button and dropdown back to default when reset button is clicked
+                    $("input[name='font'][value='Times New Roman']").prop("checked", true);
+                    $("#chooseFontColor").val("Purple");
+                })
             });
         </script>
     </body>
