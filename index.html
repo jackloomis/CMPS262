@@ -102,6 +102,8 @@
                 <li><a href="#interests" class="nav-link">Interests</a></li>
                 <li><a href="#classes" class="nav-link">Classes</a></li>
                 <li><a href="#contactInfo" class="nav-link">Contact</a></li>
+                <li><a href="#animation" class="nav-link">Animated GIF</a></li>
+                <li><a href="#sampleTable" class="nav-link">Sample Table</a></li>
                 <li><a href="#changeStyle" class="nav-link">Change Page Style</a></li>
             </ul>
         </div>
@@ -140,6 +142,13 @@
                 <p>School Email - <a href="mailto:jack.loomis@pointpark.edu">jack.loomis@pointpark.edu</a></p>
                 <p>Personal Email - <a href="mailto:jackloomis4@gmail.com">jackloomis4@gmail.com</a></p>
                 <p>Phone Number - 717-424-2849</p>
+        </div>
+
+        <div id="animation" class="page">
+        <p>This bird will fly!</p>
+        <form id="form1" runat="server">
+            <img id="sldr" src="images/flying.gif" style="position:absolute">
+        </form>
         </div>
 
         <div id="changeStyle" class="page">
@@ -187,7 +196,7 @@
         <button id="resetStyle">Reset Page Style to Default</button>
         </div>
 
-        <div id="table" class="page" style="background-color: lightblue">
+        <div id="sampleTable" class="page" style="background-color: lightblue">
             <table>
                 <tr>
                     <td><p>July 2026</p></td>
@@ -211,6 +220,15 @@
                     $($(this).attr("href")).fadeIn(300);
                 });
 
+                function rgt() {
+                    $("#sldr").animate({ left: "1000px" }, 3500, hider);
+                }
+                rgt();
+                function hider() {
+                    $("#sldr").css("left", "0px");
+                    rgt();
+                }
+
                 $("input[name='font']").change(function() {
                     let selectedFont = $(this).val();
                     $("body").css("font-family", selectedFont);
@@ -226,6 +244,7 @@
                         "font-family": "Times New Roman",
                         "color": "purple"
                     });
+
                     // set radio button and dropdown back to default when reset button is clicked
                     $("input[name='font'][value='Times New Roman']").prop("checked", true);
                     $("#chooseFontColor").val("Purple");
