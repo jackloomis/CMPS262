@@ -137,22 +137,22 @@
 
         <div id="interests" class="page" style="background-color: lightblue">
         <h4>Interests</h4>
-                <p>Video games, particularly FPS games and open-world RPGs</p>
-                <p>Going for walks and spending time outdoors</p>
-                <p>Listening to music and going to concerts</p>
+            <p>Video games, particularly FPS games and open-world RPGs</p>
+            <p>Going for walks and spending time outdoors</p>
+            <p>Listening to music and going to concerts</p>
         </div>
 
         <div id="classes" class="page" style="background-color: lightblue">
         <h4>Summer 2026 Term II Courses</h4>
-                <p>CMPS 262 - Advanced Programming</p>
-                <p>ENG 251 - World Literature: Novels</p>
+            <p>CMPS 262 - Advanced Programming</p>
+            <p>ENG 251 - World Literature: Novels</p>
         </div>
 
         <div id="contactInfo" class="page" style="background-color: lightblue">
         <h4>Contact Information</h4>
-                <p>School Email - <a href="mailto:jack.loomis@pointpark.edu">jack.loomis@pointpark.edu</a></p>
-                <p>Personal Email - <a href="mailto:jackloomis4@gmail.com">jackloomis4@gmail.com</a></p>
-                <p>Phone Number - 717-424-2849</p>
+            <p>School Email - <a href="mailto:jack.loomis@pointpark.edu">jack.loomis@pointpark.edu</a></p>
+            <p>Personal Email - <a href="mailto:jackloomis4@gmail.com">jackloomis4@gmail.com</a></p>
+            <p>Phone Number - 717-424-2849</p>
         </div>
 
         <div id="animation" class="page">
@@ -168,6 +168,7 @@
             <input type="text" id="sportsTeam"><br><br>
             <input type="submit">
         </form>
+            <p id="result"></p>
         </div>
 
         <div id="changeStyle" class="page">
@@ -251,7 +252,7 @@
                 $("#form2").on("submit", function(event) {
                     event.preventDefault();
                     let sportsTeam = $("#sportsTeam").val();
-                    document.write("Your favorite sports team is " + sportsTeam);
+                    $("#result").text("Your favorite sports team is " + sportsTeam);
                 })
 
                 $("input[name='font']").change(function() {
