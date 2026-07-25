@@ -81,9 +81,14 @@
                 margin: 10px;
             }
 
+            .page {
+                display: none;
+            }
+
             #home {
                 display: block;
             }
+
         </style>
     </head>
 
@@ -148,5 +153,17 @@
                 </tr>
             </table>
         </div>
+
+        <script>
+            $(document).ready(function() {
+                $(".nav-link").click(function(event) {
+                    event.preventDefault();
+                    $(".nav-link").removeClass("active");
+                    $(this).addClass("active");
+                    $(".page").hide();
+                    $($(this).attr("href")).fadeIn(300);
+                });
+            });
+        </script>
     </body>
 </html>
